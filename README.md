@@ -30,7 +30,7 @@ This project is designed to help manage tasks efficiently using a clean and inte
 
 ```bash
 git clone https://github.com/Nichakarn-ch/my-kanban-app.git
-cd my-kanban-app
+cd kanban-vue
 ```
 
 ### 2. Install dependencies
